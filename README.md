@@ -98,7 +98,7 @@ conséquences en découlent :
   corrections manuelles décrites plus bas —, soit parce qu'il leur donne
   plusieurs collèges en écriture, soit parce que ces collèges tombent dans des
   groupes différents. Elles sont toutes affichées, sur le même plan.
-- **22 items n'en ont aucune.** Pour vingt d'entre eux, leur collège en
+- **21 items n'en ont aucune.** Pour dix-neuf d'entre eux, leur collège en
   écriture — Médecine générale, Humanités, Génétique médicale, Radiologie,
   Biochimie, Médecines intégratives — n'a pas d'équivalent parmi les 24. Pour
   les deux autres (207, 227), l'étoile de cardiologie que donnait le
@@ -106,9 +106,9 @@ conséquences en découlent :
   portent pas, et la page l'indique : « aucun collège référent parmi les 24 du
   site ».
 
-**Quarante-cinq corrections manuelles** s'écartent du tableau, consignées en
+**Quarante-six corrections manuelles** s'écartent du tableau, consignées en
 tête de `items.js`. Vingt-sept ajoutent un collège en écriture à côté de celui que donne
-le tableau ; cinq, les 45, 148, 149, 168 et 350, donnent sa seule étoile à un item qui n'en avait
+le tableau ; six, les 45, 133, 148, 149, 168 et 350, donnent sa seule étoile à un item qui n'en avait
 aucune, son collège en écriture — génétique médicale, médecine générale —
 n'étant pas parmi les 24 ; dix
 retirent la cardiologie — son étoile, que le tableau donnait par la chirurgie
@@ -125,6 +125,7 @@ du 155, une l'ajoute au 230, sans étoile :
 | 71 — troubles des conduites alimentaires | + Pédiatrie | écriture : psychiatrie seule |
 | 117 — psoriasis | + Rhumato - Ortho. | ne le cite pas |
 | 120 — immobilité et décubitus | + Gériatrie - MPR | ne le cite pas |
+| 133 — autonomie et dépendance du sujet âgé | + Gériatrie - MPR | écriture : collège absent des 24 |
 | 136 — anesthésie | + Douleur - Soins pal. | ne le cite pas (ligne créée) |
 | 148 — infections naso-sinusiennes | + Pédiatrie | écriture : médecine générale |
 | 149 — angines et rhinopharyngites | + Pédiatrie | écriture : médecine générale |

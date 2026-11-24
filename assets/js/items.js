@@ -6,8 +6,8 @@
 
    « ref » désigne le collège en écriture, celui qui fait foi pour les EDN :
    il vient du tableau officiel écriture / relecture. Un item peut en avoir
-   plusieurs — EDN_ITEMS.ref est donc une liste — et vingt-deux items n'en
-   ont aucun ici : vingt parce que leur collège en écriture n'existe
+   plusieurs — EDN_ITEMS.ref est donc une liste — et vingt et un items n'en
+   ont aucun ici : dix-neuf parce que leur collège en écriture n'existe
    pas parmi les 24, deux parce que l'étoile en a été retirée à la main.
 
    CORRECTIONS MANUELLES, à conserver si le tableau est réimporté. Toutes sont
@@ -35,6 +35,10 @@
      ne donne l'item qu'à la réanimation, et sa colonne relecture est vide.
      Les deux lignes item-collège de la gériatrie sont étoilées, comme partout
      ailleurs où un collège en a plusieurs pour un même item.
+   · item 133 (autonomie et dépendance chez la personne âgée) — la gériatrie,
+     qui porte aussi la MPR, devient le collège en écriture. Le tableau donne
+     l'item à un collège absent des 24 : il n'avait aucune étoile, il en a
+     désormais une.
    · item 136 (anesthésie locale, locorégionale et générale) — la douleur et
      les soins palliatifs sont ajoutés aux collèges en écriture. Le tableau ne
      donne l'item qu'à la réanimation, et sa colonne relecture est vide. Ce
@@ -735,7 +739,7 @@ window.EDN_LIGNES = [
  {"id":"REF074@therapeutique","n":74,"t":"Prescription et surveillance des psychotropes","c":"therapeutique","fc":"REF074","ref":1},
  {"id":"FC01@geriatrie","n":123,"t":"Vieillissement normal","c":"geriatrie","fc":"FC01","ref":1},
  {"id":"FC02@geriatrie","n":130,"t":"La personne âgée malade : particularités sémiologiques, psychologiques et thérapeutiques","c":"geriatrie","fc":"FC02","ref":1},
- {"id":"FC03@geriatrie","n":133,"t":"Autonomie et dépendance chez la personne âgée","c":"geriatrie","fc":"FC03","ref":0},
+ {"id":"FC03@geriatrie","n":133,"t":"Autonomie et dépendance chez la personne âgée","c":"geriatrie","fc":"FC03","ref":1},
  {"id":"FC04@geriatrie","n":9,"t":"Introduction à l’éthique médicale","c":"geriatrie","fc":"FC04","ref":0},
  {"id":"FC05@geriatrie","n":81,"t":"Altération chronique de la vision et de la fonction auditive","c":"geriatrie","fc":"FC05","ref":0},
  {"id":"FC06@geriatrie","n":128,"t":"Ostéopathies fragilisantes","c":"geriatrie","fc":"FC06","ref":0},
@@ -1094,7 +1098,7 @@ window.EDN_ITEMS = [
  {"n":130,"t":"La personne âgée malade : particularités sémiologiques, psychologiques et thérapeutiques","cols":["geriatrie"],"ref":["geriatrie"]},
  {"n":131,"t":"Troubles de la marche et de l’équilibre : particularités chez le sujet âgé","cols":["geriatrie"],"ref":["geriatrie"]},
  {"n":132,"t":"Raisonner devant une plainte mnésique et un trouble neurocognitif","cols":["geriatrie"],"ref":["geriatrie"]},
- {"n":133,"t":"Autonomie et dépendance chez la personne âgée","cols":["geriatrie"]},
+ {"n":133,"t":"Autonomie et dépendance chez la personne âgée","cols":["geriatrie"],"ref":["geriatrie"]},
  {"n":134,"t":"Douleur de la personne âgée","cols":["neurologie","osteo","geriatrie","douleur","mir"],"ref":["douleur","mir"]},
  {"n":135,"t":"Autres traitements de la douleur","cols":["osteo","mir","douleur"],"ref":["mir","douleur"]},
  {"n":136,"t":"Anesthésie locale, locorégionale et générale","cols":["mir","douleur"],"ref":["mir","douleur"]},

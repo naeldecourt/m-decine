@@ -64,7 +64,7 @@
      broncho-pulmonaires », est supprimée et le collège ôté de « cols ». Elle
      n'avait pas d'étoile ; la dermatologie reste seule en écriture. D'où,
      avec les retraits de cardiologie plus bas, celui du 331 en pédiatrie et
-     les ajouts du 27 et du 230, 777 lignes.
+     les ajouts du 27, du 230 et du 352, 778 lignes.
    · item 159 (tuberculose) — la pneumologie et la pédiatrie sont ajoutées
      aux collèges en écriture, à côté de l'infectiologie, seule étoilée par
      le tableau.
@@ -154,6 +154,9 @@
      en écriture. Le tableau donne l'item à la médecine générale, absente des
      24, et place la dermatologie en relecture : l'item n'avait aucune étoile,
      il en a désormais une.
+   · item 352 (crise d'angoisse aiguë et attaque de panique) — la MIR est
+     ajoutée à l'item, sans étoile : la ligne item-collège a été créée, la
+     psychiatrie reste seule en écriture.
    · item 360 (pneumothorax) — la pneumologie est ajoutée aux collèges en
      écriture. Le tableau la place en relecture, avec la chirurgie thoracique,
      derrière la réanimation. */
@@ -621,6 +624,7 @@ window.EDN_LIGNES = [
  {"id":"REF349@mir","n":349,"t":"Infection aiguë des parties molles","c":"mir","fc":"REF349","ref":1},
  {"id":"REF357@mir","n":357,"t":"Péritonite aiguë","c":"mir","fc":"REF357","ref":1},
  {"id":"REF360@mir","n":360,"t":"Pneumothorax","c":"mir","fc":"REF360","ref":1},
+ {"id":"REF352@mir","n":352,"t":"Crise d’angoisse aiguë et attaque de panique","c":"mir","fc":"REF352","ref":0},
  {"id":"FC01@nephrologie","n":267,"t":"Hyponatrémie et hypernatrémie","c":"nephrologie","fc":"FC01","ref":1},
  {"id":"FC02@nephrologie","n":267,"t":"Anomalies du bilan potassium","c":"nephrologie","fc":"FC02","ref":1},
  {"id":"FC03@nephrologie","n":330,"t":"Diurétiques","c":"nephrologie","fc":"FC03","ref":0},
@@ -1317,7 +1321,7 @@ window.EDN_ITEMS = [
  {"n":349,"t":"Infection aiguë des parties molles","cols":["osteo","mir"],"ref":["osteo","mir"]},
  {"n":350,"t":"Grosse jambe rouge aiguë","cols":["dermatologie"],"ref":["dermatologie"]},
  {"n":351,"t":"Agitation et délire aigu","cols":["psychiatrie"],"ref":["psychiatrie"]},
- {"n":352,"t":"Crise d’angoisse aiguë et attaque de panique","cols":["psychiatrie"],"ref":["psychiatrie"]},
+ {"n":352,"t":"Crise d’angoisse aiguë et attaque de panique","cols":["psychiatrie","mir"],"ref":["psychiatrie"]},
  {"n":353,"t":"Risque et conduites suicidaires","cols":["psychiatrie","pediatrie"],"ref":["psychiatrie"]},
  {"n":354,"t":"Syndrome occlusif","cols":["hge"],"ref":["hge"]},
  {"n":355,"t":"Hémorragie digestive","cols":["hge","mir","ophtalmologie"],"ref":["hge","mir"]},

@@ -147,7 +147,7 @@ du 155, une l'ajoute au 230, sans étoile :
 | 213 — anémie | + Hématologie | ne la cite pas (relecture : pédiatrie) |
 | 220 — adénopathie superficielle | + ORL - CMF | écriture : hématologie seule |
 | 223 — dyslipidémies | + Cardiologie | relecture (médecine vasculaire) |
-| 226 — TVP et embolie pulmonaire | + MIR - Anesthésie | écriture : cardiologie seule |
+| 226 — TVP et embolie pulmonaire | + MIR - Anesthésie, + Pneumologie | écriture : cardiologie seule |
 | 227 — insuffisance veineuse chronique | − Cardiologie (ligne retirée, plus aucun collège) | écriture (médecine vasculaire) |
 | 228 — ulcère de jambe | − Cardiologie (ligne retirée), + Dermatologie | écriture (médecine vasculaire) |
 | 230 — douleur thoracique | + Pneumologie, sans étoile (ligne créée) | écriture : cardiologie |

@@ -129,7 +129,8 @@
      (insuffisance cardiaque) — la MIR est ajoutée aux collèges en écriture,
      à côté de la cardiologie, seule étoilée par le tableau. Pour le 234, ses
      deux lignes (choc cardiogénique, insuffisance cardiaque de l'adulte) sont
-     étoilées.
+     étoilées. Le 226 est ensuite étoilé aussi en pneumologie, à la demande
+     de l'utilisateur.
    · item 278 (ictère) — la pédiatrie est ajoutée aux collèges en écriture,
      à côté de l'HGE, seule étoilée par le tableau.
    · item 331 (arrêt cardiocirculatoire) — la pédiatrie est retirée de
@@ -246,7 +247,7 @@ window.EDN_LIGNES = [
  {"id":"FC02@pneumologie","n":188,"t":"Asthme et rhinite","c":"pneumologie","fc":"FC02","ref":1},
  {"id":"FC03@pneumologie","n":209,"t":"Bronchopneumopathie chronique obstructive","c":"pneumologie","fc":"FC03","ref":1},
  {"id":"FC04@pneumologie","n":204,"t":"Toux chez l’adulte","c":"pneumologie","fc":"FC04","ref":1},
- {"id":"FC05@pneumologie","n":226,"t":"Thrombose veineuse profonde et embolie pulmonaire","c":"pneumologie","fc":"FC05","ref":0},
+ {"id":"FC05@pneumologie","n":226,"t":"Thrombose veineuse profonde et embolie pulmonaire","c":"pneumologie","fc":"FC05","ref":1},
  {"id":"FC06@pneumologie","n":203,"t":"Dyspnée aiguë et chronique","c":"pneumologie","fc":"FC06","ref":1},
  {"id":"FC07@pneumologie","n":360,"t":"Pneumothorax","c":"pneumologie","fc":"FC07","ref":1},
  {"id":"FC08@pneumologie","n":159,"t":"Tuberculose de l’adulte","c":"pneumologie","fc":"FC08","ref":1},
@@ -1195,7 +1196,7 @@ window.EDN_ITEMS = [
  {"n":223,"t":"Dyslipidémies","cols":["cardiologie","endocrinologie"],"ref":["cardiologie","endocrinologie"]},
  {"n":224,"t":"Hypertension artérielle","cols":["cardiologie","pediatrie","endocrinologie","mir","nephrologie","medecine-interne","ophtalmologie"],"ref":["cardiologie"]},
  {"n":225,"t":"Artériopathies aorte et membres inférieurs","cols":["cardiologie"],"ref":["cardiologie"]},
- {"n":226,"t":"Thrombose veineuse profonde et embolie pulmonaire","cols":["cardiologie","pneumologie","hematologie","mir","medecine-interne"],"ref":["cardiologie","mir"]},
+ {"n":226,"t":"Thrombose veineuse profonde et embolie pulmonaire","cols":["cardiologie","pneumologie","hematologie","mir","medecine-interne"],"ref":["cardiologie","mir","pneumologie"]},
  {"n":227,"t":"Insuffisance veineuse chronique","cols":[]},
  {"n":228,"t":"Ulcère de jambe","cols":["dermatologie"],"ref":["dermatologie"]},
  {"n":229,"t":"Surveillance et complications des abords veineux","cols":["mir"],"ref":["mir"]},
